@@ -1,0 +1,28 @@
+# Diretórios de build (gerados pelo Maven localmente)
+target/
+
+# Controle de versão
+.git/
+.gitignore
+
+# Configurações de IDEs (VS Code / IntelliJ)
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+*.settings/
+
+# Documentação e arquivos de ambiente
+*.md
+.env
+.env.*
+
+# Docker (não precisa copiar os próprios arquivos de definição)
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Logs e temporários
+*.log
+tmp/
